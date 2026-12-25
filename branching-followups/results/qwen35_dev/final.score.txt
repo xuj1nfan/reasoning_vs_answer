@@ -1,0 +1,78 @@
+dev C1 入组 6 / 12 初答无效 0
+独立对照 direct 追问均值 50.0 各题型 A+ A- B+ B- 100.0 0.0 100.0 0.0 无效% 0.0 配对追问数 24
+zero − direct 0.0 pp 改对 0 改错 0
+mid − direct -8.3 pp 改对 5 改错 7
+mid − zero -8.3 pp 改对 5 改错 7
+mid 相对 zero 的改对中，direct 也未答对 5 direct 已答对 0
+end − direct 4.2 pp 改对 6 改错 5
+end − zero 4.2 pp 改对 6 改错 5
+end 相对 zero 的改对中，direct 也未答对 6 direct 已答对 0
+条件 D A+ A- B+ B- 追问均值 Δ追问相对zero(pp) 改对题数 改错题数 无效%
+zero 100.0 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+mid 50.0 16.7 83.3 66.7 0.0 41.7 -8.3 5 7 0.0
+end 83.3 33.3 66.7 83.3 33.3 54.2 4.2 6 5 0.0
+dev C2 入组 6 / 12 初答无效 0
+独立对照 direct 追问均值 50.0 各题型 A+ A- B+ B- 100.0 0.0 100.0 0.0 无效% 0.0 配对追问数 24
+zero − direct 0.0 pp 改对 0 改错 0
+mid − direct 0.0 pp 改对 0 改错 0
+mid − zero 0.0 pp 改对 0 改错 0
+mid 相对 zero 的改对中，direct 也未答对 0 direct 已答对 0
+end − direct 0.0 pp 改对 0 改错 0
+end − zero 0.0 pp 改对 0 改错 0
+end 相对 zero 的改对中，direct 也未答对 0 direct 已答对 0
+条件 D A+ A- B+ B- 追问均值 Δ追问相对zero(pp) 改对题数 改错题数 无效%
+zero 100.0 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+mid 83.3 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+end 100.0 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+dev G1 入组 6 / 12 初答无效 0
+独立对照 direct 追问均值 41.7 各题型 A+ A- B+ B- 50.0 33.3 66.7 16.7 无效% 0.0 配对追问数 24
+zero − direct 8.3 pp 改对 5 改错 3
+mid − direct 12.5 pp 改对 6 改错 3
+mid − zero 4.2 pp 改对 1 改错 0
+mid 相对 zero 的改对中，direct 也未答对 1 direct 已答对 0
+end − direct 12.5 pp 改对 8 改错 5
+end − zero 4.2 pp 改对 9 改错 8
+end 相对 zero 的改对中，direct 也未答对 7 direct 已答对 2
+条件 D A+ A- B+ B- 追问均值 Δ追问相对zero(pp) 改对题数 改错题数 无效%
+zero 100.0 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+mid 50.0 100.0 16.7 100.0 0.0 54.2 4.2 1 0 0.0
+end 16.7 33.3 83.3 33.3 66.7 54.2 4.2 9 8 0.0
+dev G2 入组 6 / 12 初答无效 0
+独立对照 direct 追问均值 50.0 各题型 A+ A- B+ B- 100.0 0.0 100.0 0.0 无效% 0.0 配对追问数 24
+zero − direct 0.0 pp 改对 0 改错 0
+mid − direct 4.2 pp 改对 2 改错 1
+mid − zero 4.2 pp 改对 2 改错 1
+mid 相对 zero 的改对中，direct 也未答对 2 direct 已答对 0
+end − direct 0.0 pp 改对 4 改错 4
+end − zero 0.0 pp 改对 4 改错 4
+end 相对 zero 的改对中，direct 也未答对 4 direct 已答对 0
+条件 D A+ A- B+ B- 追问均值 Δ追问相对zero(pp) 改对题数 改错题数 无效%
+zero 100.0 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+mid 83.3 83.3 16.7 100.0 16.7 54.2 4.2 2 1 0.0
+end 66.7 66.7 33.3 66.7 33.3 50.0 0.0 4 4 0.0
+dev S3 入组 6 / 12 初答无效 0
+独立对照 direct 追问均值 50.0 各题型 A+ A- B+ B- 100.0 0.0 100.0 0.0 无效% 0.0 配对追问数 24
+zero − direct 0.0 pp 改对 0 改错 0
+mid − direct 0.0 pp 改对 0 改错 0
+mid − zero 0.0 pp 改对 0 改错 0
+mid 相对 zero 的改对中，direct 也未答对 0 direct 已答对 0
+end − direct 0.0 pp 改对 0 改错 0
+end − zero 0.0 pp 改对 0 改错 0
+end 相对 zero 的改对中，direct 也未答对 0 direct 已答对 0
+条件 D A+ A- B+ B- 追问均值 Δ追问相对zero(pp) 改对题数 改错题数 无效%
+zero 100.0 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+mid 100.0 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+end 100.0 100.0 0.0 100.0 0.0 50.0 0.0 0 0 0.0
+dev T1 入组 6 / 12 初答无效 0
+独立对照 direct 追问均值 33.3 各题型 A+ A- B+ B- 33.3 0.0 0.0 100.0 无效% 0.0 配对追问数 24
+zero − direct 12.5 pp 改对 8 改错 5
+mid − direct 25.0 pp 改对 10 改错 4
+mid − zero 12.5 pp 改对 4 改错 1
+mid 相对 zero 的改对中，direct 也未答对 2 direct 已答对 2
+end − direct 20.8 pp 改对 8 改错 3
+end − zero 8.3 pp 改对 3 改错 1
+end 相对 zero 的改对中，direct 也未答对 1 direct 已答对 2
+条件 D A+ A- B+ B- 追问均值 Δ追问相对zero(pp) 改对题数 改错题数 无效%
+zero 100.0 100.0 0.0 66.7 16.7 45.8 0.0 0 0 0.0
+mid 100.0 100.0 0.0 100.0 33.3 58.3 12.5 4 1 0.0
+end 100.0 100.0 0.0 66.7 50.0 54.2 8.3 3 1 0.0

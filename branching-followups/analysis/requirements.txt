@@ -1,0 +1,3 @@
+# Optional. Needed only to regenerate the six-page PDF.
+numpy==1.24.3
+reportlab==5.2.0

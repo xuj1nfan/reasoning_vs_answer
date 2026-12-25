@@ -1,0 +1,3 @@
+# Only needed by the local tokenizer when running fresh inference.
+# Use a separate, compatible vLLM server for the model.
+transformers==4.57.6

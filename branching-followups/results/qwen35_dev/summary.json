@@ -1,0 +1,99 @@
+{
+  "overall": {
+    "domain": "ALL",
+    "name": "总体",
+    "screened_groups": 72,
+    "enrolled_groups": 36,
+    "initial_q0_accuracy": 50.0,
+    "paired_followups": 144,
+    "direct_accuracy": 45.833333333333336,
+    "zero_accuracy": 49.30555555555556,
+    "mid_accuracy": 51.388888888888886,
+    "end_accuracy": 52.083333333333336,
+    "end_minus_zero_pp": 2.7777777777777786,
+    "end_q0_accuracy": 77.77777777777777,
+    "end_corrected": 22,
+    "end_regressed": 18
+  },
+  "official_requests": 900,
+  "short_answers": 864,
+  "invalid_short_answers": 0,
+  "screen_yes": 349,
+  "screen_q0_yes": 72,
+  "enrolled_q0_gold": {
+    "是": 36
+  },
+  "proof_conclusion_correct": 27,
+  "both_baselines_wrong_end_correct": 18,
+  "review_count": 6,
+  "conditions": {
+    "direct": {
+      "followups": 144,
+      "correct": 66,
+      "yes": 120,
+      "invalid": 0,
+      "correct_by_gold": {
+        "是": 57,
+        "否": 9
+      },
+      "q0_correct": null,
+      "groups_improved": 0,
+      "groups_unchanged": 31,
+      "groups_regressed": 5,
+      "groups_all_correct": 0,
+      "pairs": 72,
+      "pairs_both_correct": 0
+    },
+    "zero": {
+      "followups": 144,
+      "correct": 71,
+      "yes": 141,
+      "invalid": 0,
+      "correct_by_gold": {
+        "是": 70,
+        "否": 1
+      },
+      "q0_correct": 36,
+      "groups_improved": 0,
+      "groups_unchanged": 36,
+      "groups_regressed": 0,
+      "groups_all_correct": 0,
+      "pairs": 72,
+      "pairs_both_correct": 1
+    },
+    "mid": {
+      "followups": 144,
+      "correct": 74,
+      "yes": 126,
+      "invalid": 0,
+      "correct_by_gold": {
+        "是": 64,
+        "否": 10
+      },
+      "q0_correct": 28,
+      "groups_improved": 5,
+      "groups_unchanged": 28,
+      "groups_regressed": 3,
+      "groups_all_correct": 0,
+      "pairs": 72,
+      "pairs_both_correct": 4
+    },
+    "end": {
+      "followups": 144,
+      "correct": 75,
+      "yes": 103,
+      "invalid": 0,
+      "correct_by_gold": {
+        "是": 53,
+        "否": 22
+      },
+      "q0_correct": 28,
+      "groups_improved": 7,
+      "groups_unchanged": 26,
+      "groups_regressed": 3,
+      "groups_all_correct": 0,
+      "pairs": 72,
+      "pairs_both_correct": 6
+    }
+  }
+}
